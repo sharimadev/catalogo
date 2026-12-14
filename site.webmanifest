@@ -1,0 +1,15 @@
+{
+  "name": "Sharima – Almacén & Taller",
+  "short_name": "Sharima",
+  "description": "Catálogo de productos, precios y ofertas.",
+  "lang": "es-CO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#083995",
+  "icons": [
+    { "src": "assets/logo-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/logo-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sharima-catalogo.vercel.app/sitemap.xml

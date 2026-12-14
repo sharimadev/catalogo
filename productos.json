@@ -1,0 +1,14 @@
+[
+  { "id": 1, "sku": "GRA-001", "nombre": "Arroz blanco premium", "categoria": "Granos", "precio": 4900, "precio_oferta": 4200, "unidad": "500g", "disponible": true, "imagen": "imagen/1.jpg" },
+  { "id": 2, "sku": "GRA-002", "nombre": "Frijol cargamanto", "categoria": "Granos", "precio": 8900, "precio_oferta": null, "unidad": "500g", "disponible": true, "imagen": "imagen/2.jpg" },
+  { "id": 3, "sku": "GRA-003", "nombre": "Lenteja", "categoria": "Granos", "precio": 5200, "precio_oferta": null, "unidad": "500g", "disponible": false, "imagen": "imagen/3.jpg" },
+  { "id": 4, "sku": "LAC-001", "nombre": "Leche entera", "categoria": "Lácteos", "precio": 4600, "precio_oferta": 4100, "unidad": "1 L", "disponible": true, "imagen": "imagen/4.jpg" },
+  { "id": 5, "sku": "LAC-002", "nombre": "Queso campesino", "categoria": "Lácteos", "precio": 12500, "precio_oferta": null, "unidad": "500g", "disponible": true, "imagen": "imagen/5.jpg" },
+  { "id": 6, "sku": "LAC-003", "nombre": "Yogur natural", "categoria": "Lácteos", "precio": 6800, "precio_oferta": null, "unidad": "1 L", "disponible": true, "imagen": "imagen/6.jpg" },
+  { "id": 7, "sku": "ASE-001", "nombre": "Detergente en polvo", "categoria": "Aseo", "precio": 18900, "precio_oferta": 16500, "unidad": "2 kg", "disponible": true, "imagen": "imagen/7.jpg" },
+  { "id": 8, "sku": "ASE-002", "nombre": "Jabón de baño", "categoria": "Aseo", "precio": 3200, "precio_oferta": null, "unidad": "unidad", "disponible": true, "imagen": "imagen/8.jpg" },
+  { "id": 9, "sku": "ASE-003", "nombre": "Papel higiénico x12", "categoria": "Aseo", "precio": 21900, "precio_oferta": null, "unidad": "paquete", "disponible": true, "imagen": "imagen/9.jpg" },
+  { "id": 10, "sku": "ELE-001", "nombre": "Licuadora 600 W", "categoria": "Electrodomésticos", "precio": 139900, "precio_oferta": 119900, "unidad": "unidad", "disponible": true, "imagen": "imagen/10.jpg" },
+  { "id": 11, "sku": "ELE-002", "nombre": "Ventilador de pedestal", "categoria": "Electrodomésticos", "precio": 189900, "precio_oferta": null, "unidad": "unidad", "disponible": true, "imagen": "imagen/11.jpg" },
+  { "id": 12, "sku": "ELE-003", "nombre": "Plancha a vapor", "categoria": "Electrodomésticos", "precio": 89900, "precio_oferta": null, "unidad": "unidad", "disponible": false, "imagen": "imagen/12.jpg" }
+]

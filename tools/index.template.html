@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f3f6fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a1224" media="(prefers-color-scheme: dark)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Sharima | Catálogo de productos, precios y ofertas</title>
+  <meta name="description" content="Catálogo de Sharima, almacén y taller en {{LOCALIDAD}}, {{REGION}}: consulta productos, precios y ofertas.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="{{DOMINIO}}/">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sharima">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Sharima | Catálogo de productos, precios y ofertas">
+  <meta property="og:description" content="Almacén y taller en {{LOCALIDAD}}, {{REGION}}. Consulta productos, precios y ofertas.">
+  <meta property="og:url" content="{{DOMINIO}}/">
+  <meta property="og:image" content="{{DOMINIO}}/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo de Sharima, almacén y taller">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sharima | Catálogo de productos, precios y ofertas">
+  <meta name="twitter:description" content="Almacén y taller en {{LOCALIDAD}}, {{REGION}}. Consulta productos, precios y ofertas.">
+  <meta name="twitter:image" content="{{DOMINIO}}/assets/og-image.png">
+  <script type="application/ld+json">{{JSON_LD}}</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="inicio" aria-hidden="true"><img src="assets/logo-192.png" width="112" height="112" alt=""></div>
+  <a class="saltar" href="#grilla">Ir a los productos</a>
+
+  <header class="cabecera">
+    <button id="menu" class="icono-boton menu" type="button" aria-controls="lateral" aria-expanded="false" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <h1 class="marca">
+      <a href="./">
+        <img src="assets/logo-96.png" width="40" height="40" alt="">
+        <span class="marca-texto"><span class="marca-nombre">Sharima</span><span class="marca-sub">Almacén &amp; Taller</span></span>
+      </a>
+    </h1>
+    <div class="buscador" role="search">
+      <label class="solo-lectores" for="buscador">Buscar productos</label>
+      <svg class="icono" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>
+      <input id="buscador" type="search" placeholder="Buscar por nombre, categoría o código" autocomplete="off" maxlength="80">
+    </div>
+  </header>
+
+  <div id="velo" class="velo"></div>
+
+  <div class="cuerpo">
+    <aside id="lateral" class="lateral" aria-label="Menú de filtros">
+      <div class="lateral-cab">
+        <span class="lateral-titulo">Menú</span>
+        <button id="cerrar-menu" class="icono-boton" type="button" aria-label="Cerrar menú">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+      </div>
+      <nav aria-label="Categorías">
+        <h2 class="titulo-lateral">Categorías</h2>
+        <div id="categorias" class="categorias"></div>
+      </nav>
+      <fieldset class="filtro">
+        <legend class="titulo-lateral">Precio</legend>
+        <label>Mínimo <input id="precio-min" type="number" min="0" step="any" inputmode="decimal"></label>
+        <label>Máximo <input id="precio-max" type="number" min="0" step="any" inputmode="decimal"></label>
+      </fieldset>
+      <label class="check"><input id="solo-ofertas" type="checkbox"> Solo ofertas</label>
+    </aside>
+
+    <main>
+      <p class="intro">Productos, precios y ofertas de Sharima en {{LOCALIDAD}}, {{REGION}}.</p>
+      <h2 class="solo-lectores">Productos</h2>
+      <p id="conteo" class="conteo" aria-live="polite">{{CONTEO}} productos</p>
+      <noscript><p class="aviso">Activa JavaScript para buscar y filtrar. Se muestran los primeros productos.</p></noscript>
+      <p id="error" class="aviso" role="alert" hidden>No se pudo cargar productos.json. Abre el sitio desde un servidor, no con file://.</p>
+      <div id="grilla" class="grilla">{{PRODUCTOS_HTML}}</div>
+      <p id="vacio" class="aviso" hidden>Sin resultados. Cambia la búsqueda o quita filtros.</p>
+      <nav id="paginacion" class="paginacion" aria-label="Paginación" hidden></nav>
+    </main>
+  </div>
+
+  <footer class="pie">
+    <p>Sharima &middot; Almacén &amp; Taller &middot; {{LOCALIDAD}}, {{REGION}}</p>
+    <p>Precios y disponibilidad informativos, sujetos a cambio. Este sitio no procesa compras, no usa cookies ni recopila datos personales.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
